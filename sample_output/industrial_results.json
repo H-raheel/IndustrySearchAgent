@@ -1,0 +1,431 @@
+[
+  {
+    "search_center": {
+      "latitude": 0.3065927,
+      "longitude": 32.5138675
+    },
+    "total_places_found": 20,
+    "total_industrial_found": 2,
+    "nearest_industrial_place": {
+      "name": "Mandela Millers limited",
+      "address": "Masaka Hwy, Kampala, Uganda",
+      "location": {
+        "latitude": 0.3058183,
+        "longitude": 32.5147754
+      },
+      "types": [
+        "manufacturer",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "distance_meters": 132.69,
+      "distance_km": 0.13,
+      "industrial_type": "mill",
+      "confidence": "HIGH",
+      "reasoning": "Name explicitly contains 'Millers' and is classified as a 'manufacturer' by Google. Strongly indicates a milling/food processing industrial facility."
+    },
+    "all_industrial_places": [
+      {
+        "name": "Mandela Millers limited",
+        "address": "Masaka Hwy, Kampala, Uganda",
+        "location": {
+          "latitude": 0.3058183,
+          "longitude": 32.5147754
+        },
+        "types": [
+          "manufacturer",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "distance_meters": 132.69,
+        "distance_km": 0.13,
+        "industrial_type": "mill",
+        "confidence": "HIGH",
+        "reasoning": "Name explicitly contains 'Millers' and is classified as a 'manufacturer' by Google. Strongly indicates a milling/food processing industrial facility."
+      },
+      {
+        "name": "Divine Mercy Women'S Group",
+        "address": "Kampala, Uganda",
+        "location": {
+          "latitude": 0.3082804,
+          "longitude": 32.515091
+        },
+        "types": [
+          "manufacturer",
+          "point_of_interest",
+          "establishment"
+        ],
+        "distance_meters": 231.79,
+        "distance_km": 0.23,
+        "industrial_type": "other_industrial",
+        "confidence": "LOW",
+        "reasoning": "Google classifies this as a 'manufacturer', which is an industrial signal. However, the name 'Divine Mercy Women's Group' is ambiguous and could refer to a community/artisan group rather than a formal industrial facility. Flagged at LOW confidence due to the manufacturer type tag, despite a weak name signal."
+      }
+    ]
+  },
+  {
+    "search_center": {
+      "latitude": 0.3099562,
+      "longitude": 32.5164978
+    },
+    "total_places_found": 20,
+    "total_industrial_found": 1,
+    "nearest_industrial_place": {
+      "name": "PATRINAH'S OVEN",
+      "address": "8G68+8JP, Kampala, Uganda",
+      "location": {
+        "latitude": 0.3108474,
+        "longitude": 32.5165718
+      },
+      "types": [
+        "bakery",
+        "food_store",
+        "food",
+        "store",
+        "point_of_interest",
+        "establishment"
+      ],
+      "distance_meters": 99.44,
+      "distance_km": 0.1,
+      "industrial_type": "factory",
+      "confidence": "MEDIUM",
+      "reasoning": "Listed as a 'bakery' which can indicate small-scale food production/manufacturing. The name 'OVEN' strongly suggests a baking/production operation rather than a mere retail outlet. Classified at MEDIUM confidence as bakeries can range from small retail shops to full-scale production facilities."
+    },
+    "all_industrial_places": [
+      {
+        "name": "PATRINAH'S OVEN",
+        "address": "8G68+8JP, Kampala, Uganda",
+        "location": {
+          "latitude": 0.3108474,
+          "longitude": 32.5165718
+        },
+        "types": [
+          "bakery",
+          "food_store",
+          "food",
+          "store",
+          "point_of_interest",
+          "establishment"
+        ],
+        "distance_meters": 99.44,
+        "distance_km": 0.1,
+        "industrial_type": "factory",
+        "confidence": "MEDIUM",
+        "reasoning": "Listed as a 'bakery' which can indicate small-scale food production/manufacturing. The name 'OVEN' strongly suggests a baking/production operation rather than a mere retail outlet. Classified at MEDIUM confidence as bakeries can range from small retail shops to full-scale production facilities."
+      }
+    ]
+  },
+  {
+    "search_center": {
+      "latitude": 0.3059263,
+      "longitude": 32.5146994
+    },
+    "total_places_found": 20,
+    "total_industrial_found": 2,
+    "nearest_industrial_place": {
+      "name": "Mandela Millers limited",
+      "address": "Masaka Hwy, Kampala, Uganda",
+      "location": {
+        "latitude": 0.3058183,
+        "longitude": 32.5147754
+      },
+      "types": [
+        "manufacturer",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "distance_meters": 14.68,
+      "distance_km": 0.01,
+      "industrial_type": "mill",
+      "confidence": "HIGH",
+      "reasoning": "Name explicitly contains 'Millers', strongly indicating a grain/food milling facility. Classified as 'manufacturer' and 'food' by Google Places, confirming industrial food processing activity."
+    },
+    "all_industrial_places": [
+      {
+        "name": "Mandela Millers limited",
+        "address": "Masaka Hwy, Kampala, Uganda",
+        "location": {
+          "latitude": 0.3058183,
+          "longitude": 32.5147754
+        },
+        "types": [
+          "manufacturer",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "distance_meters": 14.68,
+        "distance_km": 0.01,
+        "industrial_type": "mill",
+        "confidence": "HIGH",
+        "reasoning": "Name explicitly contains 'Millers', strongly indicating a grain/food milling facility. Classified as 'manufacturer' and 'food' by Google Places, confirming industrial food processing activity."
+      },
+      {
+        "name": "Divine Mercy Women'S Group",
+        "address": "Kampala, Uganda",
+        "location": {
+          "latitude": 0.3082804,
+          "longitude": 32.515091
+        },
+        "types": [
+          "manufacturer",
+          "point_of_interest",
+          "establishment"
+        ],
+        "distance_meters": 265.36,
+        "distance_km": 0.27,
+        "industrial_type": "factory / manufacturing_plant",
+        "confidence": "LOW",
+        "reasoning": "Google Places classifies this as a 'manufacturer', which is an industrial indicator. However, the name 'Divine Mercy Women's Group' is ambiguous and does not strongly suggest industrial activity on its own — it could be a community/cottage industry group. Flagged at LOW confidence due to the manufacturer classification, with no supporting address context."
+      }
+    ]
+  },
+  {
+    "search_center": {
+      "latitude": 0.3065186,
+      "longitude": 32.5149554
+    },
+    "total_places_found": 20,
+    "total_industrial_found": 2,
+    "nearest_industrial_place": {
+      "name": "Mandela Millers limited",
+      "address": "Masaka Hwy, Kampala, Uganda",
+      "location": {
+        "latitude": 0.3058183,
+        "longitude": 32.5147754
+      },
+      "types": [
+        "manufacturer",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "distance_meters": 80.4,
+      "distance_km": 0.08,
+      "industrial_type": "mill",
+      "confidence": "HIGH",
+      "reasoning": "Name explicitly contains 'Millers', strongly indicating a grain/food milling facility. Also classified as 'manufacturer' and 'food' by Google, reinforcing its industrial milling nature."
+    },
+    "all_industrial_places": [
+      {
+        "name": "Mandela Millers limited",
+        "address": "Masaka Hwy, Kampala, Uganda",
+        "location": {
+          "latitude": 0.3058183,
+          "longitude": 32.5147754
+        },
+        "types": [
+          "manufacturer",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "distance_meters": 80.4,
+        "distance_km": 0.08,
+        "industrial_type": "mill",
+        "confidence": "HIGH",
+        "reasoning": "Name explicitly contains 'Millers', strongly indicating a grain/food milling facility. Also classified as 'manufacturer' and 'food' by Google, reinforcing its industrial milling nature."
+      },
+      {
+        "name": "Divine Mercy Women'S Group",
+        "address": "Kampala, Uganda",
+        "location": {
+          "latitude": 0.3082804,
+          "longitude": 32.515091
+        },
+        "types": [
+          "manufacturer",
+          "point_of_interest",
+          "establishment"
+        ],
+        "distance_meters": 196.48,
+        "distance_km": 0.2,
+        "industrial_type": "factory / manufacturing_plant",
+        "confidence": "MEDIUM",
+        "reasoning": "Classified by Google as 'manufacturer', which suggests a production or manufacturing operation. The name alone is ambiguous (could be a community group), but the 'manufacturer' type tag provides supporting evidence for an industrial classification at MEDIUM confidence."
+      }
+    ]
+  },
+  {
+    "search_center": {
+      "latitude": 0.3098595,
+      "longitude": 32.5171084
+    },
+    "total_places_found": 20,
+    "total_industrial_found": 0,
+    "nearest_industrial_place": null,
+    "all_industrial_places": []
+  },
+  {
+    "search_center": {
+      "latitude": 0.2981931,
+      "longitude": 32.5257828
+    },
+    "total_places_found": 20,
+    "total_industrial_found": 2,
+    "nearest_industrial_place": {
+      "name": "Nalukolongo FSTP",
+      "address": "7GXG+M9X, Kampala, Uganda",
+      "location": {
+        "latitude": 0.299241,
+        "longitude": 32.525984099999995
+      },
+      "types": [
+        "manufacturer",
+        "point_of_interest",
+        "service",
+        "establishment"
+      ],
+      "distance_meters": 118.65,
+      "distance_km": 0.12,
+      "industrial_type": "other_industrial",
+      "confidence": "HIGH",
+      "reasoning": "Listed as a 'manufacturer' primary type. 'FSTP' stands for Fecal Sludge Treatment Plant — a large-scale industrial/utility processing facility for treating fecal sludge. Clearly an industrial processing operation."
+    },
+    "all_industrial_places": [
+      {
+        "name": "Nalukolongo FSTP",
+        "address": "7GXG+M9X, Kampala, Uganda",
+        "location": {
+          "latitude": 0.299241,
+          "longitude": 32.525984099999995
+        },
+        "types": [
+          "manufacturer",
+          "point_of_interest",
+          "service",
+          "establishment"
+        ],
+        "distance_meters": 118.65,
+        "distance_km": 0.12,
+        "industrial_type": "other_industrial",
+        "confidence": "HIGH",
+        "reasoning": "Listed as a 'manufacturer' primary type. 'FSTP' stands for Fecal Sludge Treatment Plant — a large-scale industrial/utility processing facility for treating fecal sludge. Clearly an industrial processing operation."
+      },
+      {
+        "name": "ALFIL MILLERS (U) LTD",
+        "address": "PLOT85, BLOCK 338 KABOJJA (A NATETE, KABOJA, Kampala, Uganda",
+        "location": {
+          "latitude": 0.2972359,
+          "longitude": 32.5264152
+        },
+        "types": [
+          "manufacturer",
+          "food",
+          "point_of_interest",
+          "establishment"
+        ],
+        "distance_meters": 127.57,
+        "distance_km": 0.13,
+        "industrial_type": "mill",
+        "confidence": "HIGH",
+        "reasoning": "Name contains 'MILLERS', directly indicating a milling/processing plant. Also classified as 'manufacturer' + 'food' by Google, strongly confirming industrial food processing operations (likely grain/flour milling)."
+      }
+    ]
+  },
+  {
+    "search_center": {
+      "latitude": 0.3262662,
+      "longitude": 32.5347212
+    },
+    "total_places_found": 20,
+    "total_industrial_found": 4,
+    "nearest_industrial_place": {
+      "name": "SanCargo warehouse",
+      "address": "8GGM+JVR, Sentema Rd, Kampala, Uganda",
+      "location": {
+        "latitude": 0.3266246,
+        "longitude": 32.5346385
+      },
+      "types": [
+        "storage",
+        "point_of_interest",
+        "establishment"
+      ],
+      "distance_meters": 40.9,
+      "distance_km": 0.04,
+      "industrial_type": "warehouse / depot",
+      "confidence": "HIGH",
+      "reasoning": "Name explicitly contains 'warehouse' and is classified under 'storage' type — clearly a logistics/storage facility."
+    },
+    "all_industrial_places": [
+      {
+        "name": "SanCargo warehouse",
+        "address": "8GGM+JVR, Sentema Rd, Kampala, Uganda",
+        "location": {
+          "latitude": 0.3266246,
+          "longitude": 32.5346385
+        },
+        "types": [
+          "storage",
+          "point_of_interest",
+          "establishment"
+        ],
+        "distance_meters": 40.9,
+        "distance_km": 0.04,
+        "industrial_type": "warehouse / depot",
+        "confidence": "HIGH",
+        "reasoning": "Name explicitly contains 'warehouse' and is tagged 'storage' — clearly a logistics/storage facility."
+      },
+      {
+        "name": "Ronnie Auto works",
+        "address": "Masanafu, Kampala, Uganda",
+        "location": {
+          "latitude": 0.3267633,
+          "longitude": 32.5349614
+        },
+        "types": [
+          "point_of_interest",
+          "car_repair",
+          "service",
+          "establishment"
+        ],
+        "distance_meters": 61.39,
+        "distance_km": 0.06,
+        "industrial_type": "workshop / fabrication_shop",
+        "confidence": "HIGH",
+        "reasoning": "Name contains 'Auto works', indicating an automotive workshop or repair/fabrication operation — a clear industrial/workshop facility."
+      },
+      {
+        "name": "Dudu Interiors",
+        "address": "Kampala, Uganda",
+        "location": {
+          "latitude": 0.3278185,
+          "longitude": 32.5352538
+        },
+        "types": [
+          "manufacturer",
+          "point_of_interest",
+          "service",
+          "establishment"
+        ],
+        "distance_meters": 182.48,
+        "distance_km": 0.18,
+        "industrial_type": "factory / manufacturing_plant",
+        "confidence": "MEDIUM",
+        "reasoning": "Classified under 'manufacturer' type on Google Places. Name 'Dudu Interiors' is ambiguous but the manufacturer tag suggests production of interior goods (e.g., furniture, fittings)."
+      },
+      {
+        "name": "Mbale millers Ltd",
+        "address": "2c Musanje Rd, Kampala, Uganda",
+        "location": {
+          "latitude": 0.3279222,
+          "longitude": 32.5357187
+        },
+        "types": [
+          "manufacturer",
+          "point_of_interest",
+          "establishment"
+        ],
+        "distance_meters": 214.96,
+        "distance_km": 0.21,
+        "industrial_type": "mill",
+        "confidence": "HIGH",
+        "reasoning": "Name explicitly contains 'millers', strongly indicating a milling/processing facility. Also tagged as 'manufacturer', confirming industrial activity."
+      }
+    ]
+  }
+]
