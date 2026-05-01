@@ -1,0 +1,6 @@
+pydantic-ai==1.88.0
+anthropic==0.97.0
+pydantic>=2.12
+pydantic-settings>=2.0
+requests>=2.31
+python-dotenv>=1.0
